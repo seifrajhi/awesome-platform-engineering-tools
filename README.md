@@ -370,6 +370,7 @@ A curated list of Platform and Production Engineering tools - Maintained by [Sai
 - [Packer](https://www.packer.io/)
 - [Kubestack](https://github.com/kbst/terraform-kubestack)
 - [Shipyard](https://shipyard.build/) - Ephemeral environment management platform.
+- [Pathway](https://pathway.build/) - Commercial software that assesses, builds and runs cloud platforms on Azure, AWS and Google Cloud from requirements set through guided choices. It generates Terraform into the owner's own cloud account and GitHub, and checks for drift after go-live.
 
 ### Container
 
