@@ -149,6 +149,7 @@ A curated list of Platform and Production Engineering tools - Maintained by [Sai
 - [Monolith](https://www.monolithai.com/) - No-code AI software built for engineers.
 - [Viktor](https://www.viktor.ai/) - Implement AI in your engineering workflow.
 - [initializ.ai](https://www.initializ.ai/) - AI-Driven Unified DevSecOps Platform.
+- [kube-belay](https://github.com/andronaft/kube-belay) - Holds an AI agent's kubectl and helm writes for human approval after a server-side dry run explains what they would change.
   
 ## Development
 
