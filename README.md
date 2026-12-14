@@ -370,6 +370,7 @@ A curated list of Platform and Production Engineering tools - Maintained by [Sai
 - [Packer](https://www.packer.io/)
 - [Kubestack](https://github.com/kbst/terraform-kubestack)
 - [Shipyard](https://shipyard.build/) - Ephemeral environment management platform.
+- [crossplane-doctor](https://github.com/efekaya-devops/crossplane-doctor) - Finds Crossplane managed resources stuck on creating or deleting, explains why, and unsticks them safely.
 
 ### Container
 
@@ -534,6 +535,7 @@ A curated list of Platform and Production Engineering tools - Maintained by [Sai
 - [Upbound](https://www.upbound.io/) - The platform for platform teams.
 - [Kubero](https://github.com/kubero-dev/kubero) - A fully self-hosted Internal Developer Platform (IDP).
 - [Roadie Internal Developer Portal](https://roadie.io) - SaaS-based Internal Developer Portal.
+- [OpenChoreo starter kit](https://github.com/efekaya-devops/openchoreo-starter-kit) - Local OpenChoreo developer platform on k3d with a separate production cluster, cross-cluster promotion and an acceptance suite.
 
 
 ## Path to senior platform engineer handbook
