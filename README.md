@@ -484,6 +484,8 @@ A curated list of Platform and Production Engineering tools - Maintained by [Sai
 - [rootly](https://rootly.com) - Manage incidents directly from Slack
 - [Pagerly](https://pagerly.io) - Manage Oncalls and Incidents on Slack
 
+- [oncall-skills](https://github.com/aniketatgithub/oncall-skills) - Production-engineering skills for AI coding agents (change safety, alert triage, rollback calls, postmortems) with deterministic executable checks, published evals, and a CI gate for dangerous changes.
+
 ### IT Service Management
 
 - [Homer](https://homer-demo.netlify.app/) - A very simple static homepage for your server.
