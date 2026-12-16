@@ -370,6 +370,7 @@ A curated list of Platform and Production Engineering tools - Maintained by [Sai
 - [Packer](https://www.packer.io/)
 - [Kubestack](https://github.com/kbst/terraform-kubestack)
 - [Shipyard](https://shipyard.build/) - Ephemeral environment management platform.
+- [Cloud Stack](https://github.com/D10S0VSkY-OSS/Stack-Lifecycle-Deployment) - Open source, self-hosted portal to plan, approve, deploy, detect drift and destroy Terraform, OpenTofu, Pulumi, CloudFormation, CDK, Ansible, Helm and Kustomize stacks, with workflows, schedules, cost estimates and an MCP server.
 
 ### Container
 
