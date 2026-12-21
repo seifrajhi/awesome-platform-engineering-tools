@@ -346,6 +346,7 @@ A curated list of Platform and Production Engineering tools - Maintained by [Sai
 - [GitHub Actions](https://docs.github.com/en/actions) - Automate, customize, and execute your software development workflows right in your repository
 - [Runme](https://runme.dev) - Infrastructure Notebooks Built with Markdown. Runme is a free tool that enables Markdown files to become runnable notebooks. You can use scripts in Shell, Perl, Python, and more.
 - [ Earthly](https://earthly.dev/) - A versatile, approachable CI/CD framework that runs every pipeline inside containers, giving you repeatable builds that you write once and run anywhere.
+- [oxid](https://github.com/ops0-ai/oxid) - Terraform and OpenTofu engine with per-resource state, locks and run history in SQLite or PostgreSQL.
 
 ### Infrastructure orchestration
 
