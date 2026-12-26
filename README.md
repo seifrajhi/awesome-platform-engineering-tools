@@ -370,6 +370,7 @@ A curated list of Platform and Production Engineering tools - Maintained by [Sai
 - [Packer](https://www.packer.io/)
 - [Kubestack](https://github.com/kbst/terraform-kubestack)
 - [Shipyard](https://shipyard.build/) - Ephemeral environment management platform.
+- [NoctHost Caddyfile Generator](https://nocthost.com/tools/caddyfile-generator) - Free browser-based Caddyfile reverse proxy and automatic HTTPS configuration generator.
 
 ### Container
 
