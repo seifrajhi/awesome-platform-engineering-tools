@@ -306,6 +306,7 @@ A curated list of Platform and Production Engineering tools - Maintained by [Sai
 - [Visual Studio Team Services](https://www.visualstudio.com/team-services/)
 - [Go CD](https://www.gocd.org/)
 - [Pipelight](https://pipelight.dev/)
+- [SuperCI](https://github.com/supercorp-ai/superci)
 
 ## Continuous Delivery
 
